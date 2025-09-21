@@ -197,3 +197,6 @@ Banks swapped successfully
 2025/01/21 13:17:50 [   112.977ms  ] 62 F1 90 AB AB AB AB AB AB AB ... (20 bytes)
 2025/01/21 13:17:50 flashing took 13.5848942s
 2025/01/21 13:17:50 stop sending nm
+
+
+
